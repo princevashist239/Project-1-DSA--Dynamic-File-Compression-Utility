@@ -1,0 +1,9 @@
+Dynamic File Compression Utility is an industry-grade system design project. 
+
+Compression algorithms like Huffman Coding are absolutely essential in modern computer science. By assigning variable-length binary codes to characters based on their frequencies, we can significantly reduce the amount of storage space required for large datasets. 
+
+Characters that appear very frequently, such as vowels and spaces, receive much shorter binary codes. Conversely, rare characters receive longer binary codes. This greedy algorithm utilizes priority queues and binary trees to construct an optimal prefix-free tree. 
+
+When we process massive amounts of text, logs, or repetitive data streams, these algorithms save incredible amounts of bandwidth and memory. The efficiency of this approach demonstrates the pure power of Data Structures and Algorithms in real-world applications! 
+
+To test this utility, we are passing in this exact block of text. Because it contains many repeating letters and standard English phrasing, the frequency map will easily allow the Min-Heap to build a highly optimized binary tree. The final output will be a flawless, lossless compressed binary file.
